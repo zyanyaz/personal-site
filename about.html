@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Yunlong Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inconsolata:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header>
+    <a href="index.html" class="site-name">Yun<em>long</em></a>
+    <p class="site-tagline">Amateur Photographer<br>Personal Gallery</p>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <section>
+      <p class="section-label">About Me</p>
+      <div class="about-grid">
+        <div class="about-body">
+          <p>
+            Hi, I'm Yunlong — I wander with a camera and collect <em>light, shadow, and quiet moments</em>
+            that most people walk past. Photography is my way of slowing down and paying attention to
+            the world. This site is my small corner of the internet where I share what I see.
+          </p>
+          <p>
+            I started shooting on my phone around 2018, then got my first mirrorless camera in 2020.
+            Since then I've fallen deep into <em>film photography</em> — there's something irreplaceable
+            about the deliberate pace of loading a roll, not chimping, and waiting for the scans.
+          </p>
+          <p>
+            My favorite moments to photograph are transitional: the hour after rain, the last light
+            before dusk, the pause between subway stops. I'm drawn to stillness inside movement —
+            and to the way ordinary streets become extraordinary when the light is right.
+          </p>
+          <p>
+            When I'm not shooting, I'm usually reading about photography, hiking somewhere new, or
+            fussing over a Lightroom preset that will probably only ever be used once.
+          </p>
+
+          <div class="stat-row">
+            <div class="stat">
+              <span class="stat-num">6+</span>
+              <span class="stat-label">Years shooting</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">200+</span>
+              <span class="stat-label">Rolls developed</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">12</span>
+              <span class="stat-label">Countries visited</span>
+            </div>
+          </div>
+        </div>
+
+        <img
+          class="about-portrait"
+          src="https://picsum.photos/seed/portrait1/600/800"
+          alt="Yunlong — self portrait"
+        />
+      </div>
+    </section>
+
+    <section>
+      <p class="section-label">Interests</p>
+      <ul class="interests-list">
+        <li data-n="01">
+          <span>
+            <span class="interest-title">Street Photography</span>
+            <span class="interest-desc">— capturing the unscripted pulse of city life</span>
+          </span>
+        </li>
+        <li data-n="02">
+          <span>
+            <span class="interest-title">Landscape &amp; Nature</span>
+            <span class="interest-desc">— chasing golden hour light and fog-draped hills</span>
+          </span>
+        </li>
+        <li data-n="03">
+          <span>
+            <span class="interest-title">Film Photography</span>
+            <span class="interest-desc">— the slow, deliberate magic of analog grain</span>
+          </span>
+        </li>
+        <li data-n="04">
+          <span>
+            <span class="interest-title">Photo Editing</span>
+            <span class="interest-desc">— developing a personal look in Lightroom &amp; darktable</span>
+          </span>
+        </li>
+        <li data-n="05">
+          <span>
+            <span class="interest-title">Travel</span>
+            <span class="interest-desc">— new places are new eyes</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <p class="section-label">Gear</p>
+      <ul class="interests-list">
+        <li data-n="●">
+          <span>
+            <span class="interest-title">Fujifilm X-T4</span>
+            <span class="interest-desc">— main digital body, JPEG straight out of camera</span>
+          </span>
+        </li>
+        <li data-n="●">
+          <span>
+            <span class="interest-title">Canon AE-1</span>
+            <span class="interest-desc">— the film camera that started it all</span>
+          </span>
+        </li>
+        <li data-n="●">
+          <span>
+            <span class="interest-title">Kodak Portra 400</span>
+            <span class="interest-desc">— go-to color film, especially in low light</span>
+          </span>
+        </li>
+        <li data-n="●">
+          <span>
+            <span class="interest-title">Ilford HP5</span>
+            <span class="interest-desc">— black & white pushed to 1600 for street</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Yunlong</span>
+    <span>Made with plain HTML — no frameworks</span>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const mobileNav = document.getElementById("mobileNav");
+    const mobileClose = document.getElementById("mobileNavClose");
+    function openNav()  { mobileNav.classList.add("open");    hamburger.classList.add("open");    document.body.style.overflow = "hidden"; }
+    function closeNav() { mobileNav.classList.remove("open"); hamburger.classList.remove("open"); document.body.style.overflow = ""; }
+    hamburger.addEventListener("click", openNav);
+    mobileClose.addEventListener("click", closeNav);
+    mobileNav.addEventListener("click", e => { if (e.target === mobileNav) closeNav(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeNav(); });
+  </script>
+
+</body>
+</html>

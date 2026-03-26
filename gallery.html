@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Yunlong Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inconsolata:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <a href="index.html">Home</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header>
+    <a href="index.html" class="site-name">Yun<em>long</em></a>
+    <p class="site-tagline">Amateur Photographer<br>Personal Gallery</p>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <p class="section-label">Gallery</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="street">Street</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+        <button class="filter-btn" data-filter="film">Film</button>
+        <button class="filter-btn" data-filter="portrait">Portrait</button>
+      </div>
+
+      <!--
+        Pattern repeats every 4 items:
+          item 4n+1 → wide (col 1-2, row top)      aspect 16:9
+          item 4n+2 → square (col 1, row bottom)   aspect 1:1
+          item 4n+3 → square (col 2, row bottom)   aspect 1:1
+          item 4n+4 → tall (col 3, spans 2 rows)   no fixed aspect
+      -->
+      <div class="gallery-masonry" id="gallery">
+
+        <!-- Group 1 -->
+        <div class="gallery-slot" data-category="street"    data-src="https://picsum.photos/seed/g1/1400/800"   data-caption="Street — Tokyo, 2025">
+          <img src="https://picsum.photos/seed/g1/900/500"  alt="Street scene" loading="lazy" />
+          <span class="slot-caption">Tokyo, 2025</span>
+        </div>
+        <div class="gallery-slot" data-category="landscape" data-src="https://picsum.photos/seed/g2/900/900"    data-caption="Landscape — Hokkaido">
+          <img src="https://picsum.photos/seed/g2/600/600"  alt="Landscape" loading="lazy" />
+          <span class="slot-caption">Hokkaido</span>
+        </div>
+        <div class="gallery-slot" data-category="film"      data-src="https://picsum.photos/seed/g3/900/900"    data-caption="Film — Portra 400">
+          <img src="https://picsum.photos/seed/g3/600/600"  alt="Film photo" loading="lazy" />
+          <span class="slot-caption">Portra 400</span>
+        </div>
+        <div class="gallery-slot" data-category="portrait"  data-src="https://picsum.photos/seed/g4/800/1200"   data-caption="Portrait — Natural light">
+          <img src="https://picsum.photos/seed/g4/600/900"  alt="Portrait" loading="lazy" />
+          <span class="slot-caption">Natural light</span>
+        </div>
+
+        <!-- Group 2 -->
+        <div class="gallery-slot" data-category="landscape" data-src="https://picsum.photos/seed/g5/1400/800"   data-caption="Landscape — Golden hour">
+          <img src="https://picsum.photos/seed/g5/900/500"  alt="Golden hour" loading="lazy" />
+          <span class="slot-caption">Golden hour</span>
+        </div>
+        <div class="gallery-slot" data-category="street"    data-src="https://picsum.photos/seed/g6/900/900"    data-caption="Street — Rainy evening">
+          <img src="https://picsum.photos/seed/g6/600/600"  alt="Rain" loading="lazy" />
+          <span class="slot-caption">Rainy evening</span>
+        </div>
+        <div class="gallery-slot" data-category="film"      data-src="https://picsum.photos/seed/g7/900/900"    data-caption="Film — HP5, pushed">
+          <img src="https://picsum.photos/seed/g7/600/600"  alt="HP5" loading="lazy" />
+          <span class="slot-caption">HP5 pushed</span>
+        </div>
+        <div class="gallery-slot" data-category="landscape" data-src="https://picsum.photos/seed/g8/800/1200"   data-caption="Landscape — Morning fog">
+          <img src="https://picsum.photos/seed/g8/600/900"  alt="Fog" loading="lazy" />
+          <span class="slot-caption">Morning fog</span>
+        </div>
+
+        <!-- Group 3 -->
+        <div class="gallery-slot" data-category="street"    data-src="https://picsum.photos/seed/g9/1400/800"   data-caption="Street — Markets">
+          <img src="https://picsum.photos/seed/g9/900/500"  alt="Markets" loading="lazy" />
+          <span class="slot-caption">Markets</span>
+        </div>
+        <div class="gallery-slot" data-category="portrait"  data-src="https://picsum.photos/seed/g10/900/900"   data-caption="Portrait — Window seat">
+          <img src="https://picsum.photos/seed/g10/600/600" alt="Window" loading="lazy" />
+          <span class="slot-caption">Window seat</span>
+        </div>
+        <div class="gallery-slot" data-category="landscape" data-src="https://picsum.photos/seed/g11/900/900"   data-caption="Landscape — Coastal cliffs">
+          <img src="https://picsum.photos/seed/g11/600/600" alt="Cliffs" loading="lazy" />
+          <span class="slot-caption">Coastal cliffs</span>
+        </div>
+        <div class="gallery-slot" data-category="film"      data-src="https://picsum.photos/seed/g12/800/1200"  data-caption="Film — Expired Velvia">
+          <img src="https://picsum.photos/seed/g12/600/900" alt="Velvia" loading="lazy" />
+          <span class="slot-caption">Expired Velvia</span>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lb-close">✕</button>
+      <button class="lightbox-nav lightbox-prev" id="lb-prev">‹</button>
+      <button class="lightbox-nav lightbox-next" id="lb-next">›</button>
+      <img src="" alt="" id="lb-img" />
+      <p class="lightbox-caption" id="lb-caption"></p>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Yunlong</span>
+    <span>Made with plain HTML — no frameworks</span>
+  </footer>
+
+  <script>
+    // ── hamburger ──
+    const hamburger   = document.getElementById('hamburger');
+    const mobileNav   = document.getElementById('mobileNav');
+    const mobileClose = document.getElementById('mobileNavClose');
+
+    function openNav()  { mobileNav.classList.add('open');    hamburger.classList.add('open');    document.body.style.overflow = 'hidden'; }
+    function closeNav() { mobileNav.classList.remove('open'); hamburger.classList.remove('open'); document.body.style.overflow = ''; }
+
+    hamburger.addEventListener('click', openNav);
+    mobileClose.addEventListener('click', closeNav);
+    mobileNav.addEventListener('click', e => { if (e.target === mobileNav) closeNav(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+
+    // ── filter ──
+    const slots = Array.from(document.querySelectorAll('.gallery-slot'));
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        slots.forEach(s => { s.style.display = (f === 'all' || s.dataset.category === f) ? '' : 'none'; });
+      });
+    });
+
+    // ── lightbox ──
+    const lightbox = document.getElementById('lightbox');
+    const lbImg    = document.getElementById('lb-img');
+    const lbCap    = document.getElementById('lb-caption');
+    let current = 0;
+    let visible = [];
+
+    function visibleSlots() { return slots.filter(s => s.style.display !== 'none'); }
+
+    function showSlide(i) {
+      const el = visible[i];
+      lbImg.src = el.dataset.src;
+      lbCap.textContent = el.dataset.caption;
+    }
+
+    slots.forEach(slot => {
+      slot.addEventListener('click', () => {
+        visible = visibleSlots();
+        current = visible.indexOf(slot);
+        showSlide(current);
+        lightbox.classList.add('open');
+      });
+    });
+
+    document.getElementById('lb-close').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+    document.getElementById('lb-prev').addEventListener('click', e => {
+      e.stopPropagation();
+      current = (current - 1 + visible.length) % visible.length;
+      showSlide(current);
+    });
+
+    document.getElementById('lb-next').addEventListener('click', e => {
+      e.stopPropagation();
+      current = (current + 1) % visible.length;
+      showSlide(current);
+    });
+
+    document.addEventListener('keydown', e => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape')      lightbox.classList.remove('open');
+      if (e.key === 'ArrowLeft')   { current = (current - 1 + visible.length) % visible.length; showSlide(current); }
+      if (e.key === 'ArrowRight')  { current = (current + 1) % visible.length; showSlide(current); }
+    });
+  </script>
+
+</body>
+</html>

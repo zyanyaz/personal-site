@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yunlong — Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inconsolata:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+<!--hello->
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <a href="index.html" class="active">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <header>
+    <a href="index.html" class="site-name">Yun<em>long</em></a>
+    <p class="site-tagline">Amateur Photographer<br>Personal Gallery</p>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+
+    <!-- Hero with "View Gallery" button bottom-right -->
+    <div class="hero">
+      <img class="hero-img" src="https://picsum.photos/seed/hero1/1600/900" alt="Featured photograph" />
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <div class="hero-text-left">
+          <h2>Light finds its way<br>through everything.</h2>
+          <p>Recent work — February 2026</p>
+        </div>
+        <a href="gallery.html" class="hero-btn">View Gallery</a>
+      </div>
+    </div>
+
+    <!-- Featured: Pic1 large left spanning 2 rows, Pic2 top-right, Pic3 bottom-right -->
+    <section>
+      <p class="section-label">Featured</p>
+      <div class="featured-grid">
+        <div class="gallery-slot">
+          <img src="https://picsum.photos/seed/feat1/800/1000" alt="Featured 1" />
+          <span class="slot-caption">Morning light</span>
+        </div>
+        <div class="gallery-slot">
+          <img src="https://picsum.photos/seed/feat2/600/450" alt="Featured 2" />
+          <span class="slot-caption">Urban geometry</span>
+        </div>
+        <div class="gallery-slot">
+          <img src="https://picsum.photos/seed/feat3/600/450" alt="Featured 3" />
+          <span class="slot-caption">Still waters</span>
+        </div>
+      </div>
+      <a href="gallery.html" class="view-all-link">View full gallery</a>
+    </section>
+
+    <!-- Intro / bio -->
+    <section id="about">
+      <p class="section-label">Intro</p>
+      <p class="bio-text">
+        Hi, I'm Yunlong — I wander with a camera and collect <strong>light, shadow, and quiet moments</strong>
+        that most people walk past. Photography is my way of slowing down and paying attention to the
+        world. This site is my small corner of the internet where I share what I see.
+      </p>
+      <a href="about.html" class="view-all-link">More about me</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Yunlong</span>
+    <span>Made with plain HTML — no frameworks</span>
+  </footer>
+
+  <script>
+    const hamburger   = document.getElementById('hamburger');
+    const mobileNav   = document.getElementById('mobileNav');
+    const mobileClose = document.getElementById('mobileNavClose');
+
+    function openNav() {
+      mobileNav.classList.add('open');
+      hamburger.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeNav() {
+      mobileNav.classList.remove('open');
+      hamburger.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    hamburger.addEventListener('click', openNav);
+    mobileClose.addEventListener('click', closeNav);
+    mobileNav.addEventListener('click', e => { if (e.target === mobileNav) closeNav(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  </script>
+
+</body>
+</html>
