@@ -255,6 +255,44 @@ section:nth-child(3) { animation-delay: 0.55s; }
   color: var(--mid);
 }
 
+.bio-gallery {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.8rem;
+}
+
+.bio-gallery .gallery-slot {
+  height: 130px;
+  border: 1px solid var(--dim);
+  background: var(--light);
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.bio-gallery .gallery-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.bio-gallery .gallery-slot:hover img {
+  transform: scale(1.05);
+}
+
+.bio-gallery .slot-caption {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  color: rgba(245,240,232,0.95);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 6px rgba(0,0,0,0.5);
+  opacity: 1;
+}
+
 /* ── view-all link ── */
 .view-all-link {
   display: inline-flex;
@@ -273,6 +311,63 @@ section:nth-child(3) { animation-delay: 0.55s; }
 .view-all-link::after { content: '→'; transition: transform 0.2s; }
 .view-all-link:hover { color: var(--ink); }
 .view-all-link:hover::after { transform: translateX(3px); }
+
+/* ── guestbook ── */
+.guestbook-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 760px;
+  margin-top: 1rem;
+}
+
+.guestbook-status {
+  color: var(--mid);
+  font-family: 'Inconsolata', monospace;
+  font-size: 0.72rem;
+  margin-top: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.guestbook-list {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+}
+
+.guestbook-entry {
+  background: rgba(255,255,255,0.85);
+  border: 1px solid var(--dim);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.guestbook-entry strong {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.guestbook-entry time {
+  display: block;
+  font-family: 'Inconsolata', monospace;
+  font-size: 0.62rem;
+  color: var(--mid);
+  margin-bottom: 0.45rem;
+}
+
+.guestbook-entry p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0;
+}
+
+.guestbook-empty {
+  font-family: 'Inconsolata', monospace;
+  color: var(--mid);
+  padding: 1rem 0.5rem;
+}
 
 /* ══════════════════════════════════════
    HERO
